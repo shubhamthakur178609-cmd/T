@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Holi My Love ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  padding:0;
+  text-align:center;
+  font-family:Arial;
+  background:linear-gradient(45deg,#ff0080,#ff8c00,#40e0d0,#ff1493);
+  color:white;
+}
+
+h1{
+  margin-top:30px;
+  font-size:35px;
+}
+
+.photos{
+  margin-top:30px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.photos img{
+  width:250px;
+  height:auto;              /* Full photo visible */
+  border-radius:15px;       /* Rectangle with soft corners */
+  border:5px solid white;
+  box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+button{
+  padding:12px 25px;
+  font-size:18px;
+  border:none;
+  border-radius:25px;
+  margin-top:25px;
+  cursor:pointer;
+  background:white;
+  color:#ff1493;
+}
+
+#msg{
+  display:none;
+  margin-top:20px;
+  font-size:22px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌸 Happy Holi My Jaan 🌸</h1>
+
+<div class="photos">
+  <img src="me.jpg">
+  <img src="love.jpg">
+</div>
+
+<button onclick="show()">Click for Surprise 💖</button>
+
+<div id="msg">
+  Tum meri life ka sabse pyara rang ho ❤️  
+  Happy Holi Meri Jaan 💕  
+</div>
+
+<script>
+function show(){
+  document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
